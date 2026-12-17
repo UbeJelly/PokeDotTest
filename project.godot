@@ -12,7 +12,7 @@ config_version=5
 
 config/name="PokeDotTest"
 run/main_scene="uid://da7oebvc3q68a"
-config/features=PackedStringArray("4.6", "Forward Plus")
+config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
 [display]

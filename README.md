@@ -14,12 +14,10 @@ func _ready() -> void:
 	add_child(pokeapi)
 	
 	pokeapi.get_ability(1)
-	await pokeapi.request_completed
 	var ability: Dictionary = pokeapi.ability.data
 	print("\n"+JSON.stringify(ability, "\t")+"\n")
 	
 	pokeapi.get_pokemon("ditto")
-	await pokeapi.request_completed
 	var pokemon: Dictionary = pokeapi.pokemon.get_data()
 	print("\n"+JSON.stringify(pokemon, "\t")+"\n")
 ```
@@ -34,12 +32,8 @@ func _ready() -> void:
 	add_child(pokeapi)
 
 	pokeapi.get_pokemon("pikachu")
-	await pokeapi.request_completed
 
 	var pikachu: Pokemon = Pokemon.new()
-	pikachu.name = "Pikachu"
-	add_child(pikachu, true)
-
 	var pokedex: Dictionary = pokeapi.pokemon.get_data()
 	pikachu.data = pokedex
 

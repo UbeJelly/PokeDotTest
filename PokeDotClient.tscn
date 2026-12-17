@@ -4,8 +4,5 @@
 
 [node name="PokeDotClient" type="HTTPRequest" unique_id=405029991]
 script = ExtResource("1")
-print_data = false
-print_result = false
-print_response = false
 
 [connection signal="request_completed" from="." to="." method="_on_request_completed"]
